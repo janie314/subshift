@@ -268,9 +268,9 @@ checksum = "dc897dd8d9e8bd1ed8cdad82b5966c3e0ecae09fb1907d58efaa013543185d0a"
 
 [[package]]
 name = "rsubs-lib"
-version = "0.3.3"
+version = "0.3.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "96d8ef921b51166efbdcb17529727299e78d9ea28b35af63218422d2d6594c9f"
+checksum = "6cccd363d956d25e7dc83d8ab1607b85003ee91c288ceed256fd4b3d5abe6d0f"
 dependencies = [
  "regex",
  "serde",
